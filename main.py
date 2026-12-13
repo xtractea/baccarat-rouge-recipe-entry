@@ -18,11 +18,14 @@ from pathlib import Path
 
 # Concentrate, in drops of 10% dilutions in perfumer's alcohol.
 # Ambroxan carries both the ambergris heart and the base note; the
-# amberwood is an Iso E Super-style woody-amber material.
+# amberwood is an Iso E Super-style woody-amber material, named in the
+# entry text so a buyer knows what to order. Saffron sits at 9 drops:
+# at 8 the opening read as generic amber, and the saffron-amberwood-
+# balsam spine is what makes this scent recognisable.
 DROPS = [
-    ("ambroxan (the ambergris glow)", 30),
-    ("amberwood", 25),
-    ("saffron", 8),
+    ("ambroxan (ambergris glow)", 30),
+    ("amberwood (Iso E Super-style)", 25),
+    ("saffron", 9),
     ("jasmine", 6),
     ("fir balsam", 5),
     ("cedarwood", 4),
@@ -38,8 +41,8 @@ STEPS = [
     "Stir in the ethyl maltol solution, cap, rest 48 hours.",
     "Dilute 2 ml concentrate with 8 ml perfumer's alcohol in a dark "
     "glass spray bottle: a wearable 20% parfum.",
-    "Macerate 3-4 weeks cool and dark, shaking weekly; sharp saffron "
-    "settles into warm amber. Ready when no alcohol sting remains.",
+    "Macerate 3-4 weeks cool and dark, shaking weekly, until the "
+    "alcohol sting is gone and saffron turns to warm amber.",
     "Patch-test; wear 1-2 sprays on pulse points, unrubbed. Store "
     "upright, dark and cool; use within a year. Too sweet? Halve the "
     "ethyl maltol; too flat? Add 5 drops ambroxan.",
